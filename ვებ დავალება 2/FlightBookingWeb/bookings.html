@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bookings</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>All Bookings</h2>
+    <button onclick="loadBookings()">Refresh</button>
+    <table id="bookingsTable">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Flight ID</th>
+                <th>Passenger</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <h3>Make a Booking</h3>
+    <input id="flightId" type="number" placeholder="Flight ID">
+    <input id="passengerName" placeholder="Passenger Name">
+    <button onclick="addBooking()">Book</button>
+
+    <br><br>
+    <a href="index.html">← Back</a>
+
+    <script src="app.js"></script>
+</body>
+</html>
